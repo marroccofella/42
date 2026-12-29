@@ -40,8 +40,7 @@ browser's localStorage and is never sent anywhere except Google's API.
 ## Security note
 
 This is a **client-side** app: any API key present at build time is embedded in the
-served JavaScript bundle. Deploy with a key only if you accept that, or put the
-Gemini call behind a serverless proxy (e.g. a Netlify function) instead.
+served JavaScript bundle. Keep personal keys out of public builds. Use a protected server-side proxy for a shared deployment. See [security and reporting guidance](SECURITY.md).
 
 ---
 
